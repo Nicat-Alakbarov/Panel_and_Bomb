@@ -1,0 +1,17 @@
+C:\Users\Nicat\Desktop\Panel and bomb\bin\Debug\net8.0-windows\Panel and bomb.exe
+C:\Users\Nicat\Desktop\Panel and bomb\bin\Debug\net8.0-windows\Panel and bomb.deps.json
+C:\Users\Nicat\Desktop\Panel and bomb\bin\Debug\net8.0-windows\Panel and bomb.runtimeconfig.json
+C:\Users\Nicat\Desktop\Panel and bomb\bin\Debug\net8.0-windows\Panel and bomb.dll
+C:\Users\Nicat\Desktop\Panel and bomb\bin\Debug\net8.0-windows\Panel and bomb.pdb
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel_and_bomb.Form1.resources
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.dll
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\refint\Panel and bomb.dll
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.pdb
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel and bomb.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\ref\Panel and bomb.dll
+C:\Users\Nicat\Desktop\Panel and bomb\obj\Debug\net8.0-windows\Panel_and_bomb.Properties.Resources.resources
